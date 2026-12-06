@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #0d3b2e;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 520px;
+  gap: 10px;
+}
+
+#hud {
+  font-weight: bold;
+  color: #a3e635;
+}
+
+button, select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #2e8b57;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3cb371;
+}
+
+canvas {
+  background: #1a1a1a;
+  border: 3px solid #f0d060;
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* On-screen controls */
+.dpad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.dpad-middle {
+  display: flex;
+  gap: 6px;
+}
+
+.dpad button {
+  width: 48px;
+  height: 48px;
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Modal Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.modal {
+  background: #0a3d2c;
+  border: 2px solid #f0d060;
+  padding: 24px 32px;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
