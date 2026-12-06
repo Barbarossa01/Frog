@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Frogger</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <header>
+      <h1>Frogger</h1>
+      <div id="hud">Score: 0 | Lives: 3 | Time: 30</div>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+      <button id="restartBtn">New Game</button>
+    </header>
+
+    <!-- 13 columns x 13 rows, where each grid square is 40x40 pixels (13 * 40 = 520) -->
+    <canvas id="gameCanvas" width="520" height="520"></canvas>
+
+    <!-- Touch / On-screen D-Pad -->
+    <div class="dpad">
+      <button data-dir="up">▲</button>
+      <div class="dpad-middle">
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game Over / Win Popup -->
+  <div id="overlay" class="overlay hidden">
+    <div class="modal">
+      <h2 id="modalTitle">Game Over</h2>
+      <p id="modalMessage">Score: 0</p>
+      <button id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
